@@ -1,0 +1,84 @@
+{
+  "source_repo": "Arch-Network/arch-network",
+  "source_tag": "v0.13.2",
+  "source_sha": "97554ea7ba70653dc7c713ec93e557242b78f10f",
+  "release_type": "stable",
+  "prerelease": false,
+  "make_latest": true,
+  "s3_prefix": "s3://arch-network-dev-releases/v0.13.2",
+  "manifest_path": "release-manifests/v0.13.2.json",
+  "ghcr_tags": {
+    "validator": [
+      "ghcr.io/arch-network/validator:97554ea7ba70653dc7c713ec93e557242b78f10f",
+      "ghcr.io/arch-network/validator:v0.13.2",
+      "ghcr.io/arch-network/validator:0.13.2",
+      "ghcr.io/arch-network/validator:latest"
+    ],
+    "bootnode": [
+      "ghcr.io/arch-network/bootnode:97554ea7ba70653dc7c713ec93e557242b78f10f",
+      "ghcr.io/arch-network/bootnode:v0.13.2",
+      "ghcr.io/arch-network/bootnode:0.13.2",
+      "ghcr.io/arch-network/bootnode:latest"
+    ],
+    "local_validator": [
+      "ghcr.io/arch-network/local_validator:97554ea7ba70653dc7c713ec93e557242b78f10f",
+      "ghcr.io/arch-network/local_validator:v0.13.2",
+      "ghcr.io/arch-network/local_validator:0.13.2",
+      "ghcr.io/arch-network/local_validator:latest"
+    ],
+    "storage_service": [
+      "ghcr.io/arch-network/storage-service:97554ea7ba70653dc7c713ec93e557242b78f10f",
+      "ghcr.io/arch-network/storage-service:v0.13.2",
+      "ghcr.io/arch-network/storage-service:0.13.2",
+      "ghcr.io/arch-network/storage-service:latest"
+    ],
+    "mint_tokens": [
+      "ghcr.io/arch-network/mint-tokens:97554ea7ba70653dc7c713ec93e557242b78f10f",
+      "ghcr.io/arch-network/mint-tokens:v0.13.2",
+      "ghcr.io/arch-network/mint-tokens:0.13.2",
+      "ghcr.io/arch-network/mint-tokens:latest"
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "bootnode-aarch64-apple-darwin",
+      "sha256": "3afb76bf5ba0849dd1ec1a0f896521d310aeec056771f6a40a1edf4c30b376d3"
+    },
+    {
+      "name": "bootnode-x86_64-unknown-linux-gnu",
+      "sha256": "b29d63b9ff53719e6dc62b857ee8c57f1c9c9ef44e759030dd52951368cb4062"
+    },
+    {
+      "name": "libarch_plugin_kafka-aarch64-apple-darwin.dylib",
+      "sha256": "e1bca9738b32c2696935748b1a492d9fd41ac46858b8a264d9494b03c6a2f11e"
+    },
+    {
+      "name": "libarch_plugin_kafka-x86_64-unknown-linux-gnu.so",
+      "sha256": "e89bf6d69b43fc8bb1fe8c49b22fbbe1d38ee2ba738b898ad8e7c15aad93f52c"
+    },
+    {
+      "name": "local_validator-aarch64-apple-darwin",
+      "sha256": "644c92cb4869f836e8547a8f0d362774f028a8e62f33b4b8682848b6aa651165"
+    },
+    {
+      "name": "local_validator-x86_64-unknown-linux-gnu",
+      "sha256": "b136253b46ef466d37ebe1434a950c2915c7eabc9580e13cc0ea4e9bb3454279"
+    },
+    {
+      "name": "mint-tokens-x86_64-unknown-linux-gnu",
+      "sha256": "c54bb7e4304feeb02976db2dfc91faf923f14e20cb7189e0a6c3dfd6e2aadd34"
+    },
+    {
+      "name": "storage-service-x86_64-unknown-linux-gnu",
+      "sha256": "acda8717c94a52e6c8911a9090cb2b1306c5ace1db2fbfb8ea89c5cd778bf92b"
+    },
+    {
+      "name": "validator-aarch64-apple-darwin",
+      "sha256": "907f4603f6a431faf2effb2896935271fe27ace1e72cb16db5adb21cc8d4c7c2"
+    },
+    {
+      "name": "validator-x86_64-unknown-linux-gnu",
+      "sha256": "d0d467f5b6108ca97e52dd05a8fc24be89d79bbf148bcac2f47cc2f3a10c3701"
+    }
+  ]
+}
