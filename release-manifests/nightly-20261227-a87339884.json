@@ -1,0 +1,74 @@
+{
+  "source_repo": "Arch-Network/arch-network",
+  "source_branch": "dev",
+  "source_sha": "a87339884a9585ce6f44d7572727d25dfbd23395",
+  "nightly_id": "nightly-20261227-a87339884",
+  "prerelease": true,
+  "make_latest": false,
+  "s3_prefix": "s3://arch-network-dev-releases/nightly-20261227-a87339884",
+  "manifest_path": "release-manifests/nightly-20261227-a87339884.json",
+  "ghcr_tags": {
+    "validator": [
+      "ghcr.io/arch-network/validator:a87339884a9585ce6f44d7572727d25dfbd23395",
+      "ghcr.io/arch-network/validator:nightly-20261227-a87339884",
+      "ghcr.io/arch-network/validator:nightly-latest"
+    ],
+    "bootnode": [
+      "ghcr.io/arch-network/bootnode:a87339884a9585ce6f44d7572727d25dfbd23395",
+      "ghcr.io/arch-network/bootnode:nightly-20261227-a87339884",
+      "ghcr.io/arch-network/bootnode:nightly-latest"
+    ],
+    "local_validator": [
+      "ghcr.io/arch-network/local_validator:a87339884a9585ce6f44d7572727d25dfbd23395",
+      "ghcr.io/arch-network/local_validator:nightly-20261227-a87339884",
+      "ghcr.io/arch-network/local_validator:nightly-latest"
+    ],
+    "mint_tokens": [
+      "ghcr.io/arch-network/mint-tokens:a87339884a9585ce6f44d7572727d25dfbd23395",
+      "ghcr.io/arch-network/mint-tokens:nightly-20261227-a87339884",
+      "ghcr.io/arch-network/mint-tokens:nightly-latest"
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "bootnode-aarch64-apple-darwin",
+      "sha256": "876bd32062261ec0c0b99caa3e376e5151ad4f5c48539e0dda1f9bf32ddc33c4"
+    },
+    {
+      "name": "bootnode-x86_64-apple-darwin",
+      "sha256": "61cfbf15575322ff60ef4c790f155bb847480c6fe35418643a9a680be81921aa"
+    },
+    {
+      "name": "bootnode-x86_64-unknown-linux-gnu",
+      "sha256": "afe98057937a8f643fe9f69d39c2bbf1151baf8ebfcf1e58264b9651fcf2c1b2"
+    },
+    {
+      "name": "local_validator-aarch64-apple-darwin",
+      "sha256": "9899a7a37a9c5aff8676691aafae68f032d295d3acbc8a3c7b67bc9cfe908c49"
+    },
+    {
+      "name": "local_validator-x86_64-apple-darwin",
+      "sha256": "5560cba0099d1c419e38bc0658bdb5ea673fa1879c90d44b63ed57f022288dd6"
+    },
+    {
+      "name": "local_validator-x86_64-unknown-linux-gnu",
+      "sha256": "39682afed9659edd95de0b650599e7d7249000a34dd03841ff631ea8f096bf44"
+    },
+    {
+      "name": "mint-tokens-x86_64-unknown-linux-gnu",
+      "sha256": "cf5299f3ecf5ac1d0ca8f9f0a22182f77b39cb640b324795cdc472cb565ab072"
+    },
+    {
+      "name": "validator-aarch64-apple-darwin",
+      "sha256": "63bf1bb5651042c6972086de4d0ae0b7052c63252334d38139064b9bc292d15c"
+    },
+    {
+      "name": "validator-x86_64-apple-darwin",
+      "sha256": "025e146c2538c099563b70bb21aabfab66d19cdeedef214fe22e81656ed8291e"
+    },
+    {
+      "name": "validator-x86_64-unknown-linux-gnu",
+      "sha256": "62151b268723ecb8838cb9eb6ef87cc03ed8bd593421fbc6843a925b71cee8f5"
+    }
+  ]
+}
