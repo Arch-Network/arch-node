@@ -8,7 +8,7 @@ This folder contains docker images than can be used as starting point for runnin
 ## Running arch-node
 
 - Clone this git repository and `cd` into the `docker` folder. You'll find a `compose.yaml` file.
-- Edit the file to suit your environment. Most notably, you must provide the details that arch-node will use to connect to your Bitcoin node. These parameters are prefixed with `BITCOIN_RPC_`
+- Edit the file to suit your environment. Set the `BITCOIN_RPC_*` values for your Bitcoin node. The Compose file uses `host.docker.internal` to reach a Bitcoin node running on the Docker host; if Bitcoin runs in another Compose service, use that service name instead. The `extra_hosts` entry enables the host name on Linux Docker Engine.
 - To start `arch-node`, run `docker compose pull` followed by `docker compose up`.
 
 ---
